@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>HTML DOM Data Access</h1>
+    <div id="object-display"></div>
+    <hr>
+    <div id="array-index-display"></div>
+    <hr>
+    <div id="array-methods-display"></div>
+    <script>
+        const student = {
+            name: "Jordan",
+            grade: "A+",
+            subject: "Web Development"
+        };
+        document.getElementById("object-display").innerHTML = 
+            `<strong>Object Access:</strong> ${student.name} is excelling in ${student.subject}.`;
+        const tools = ["HTML", "CSS", "JavaScript", "React"];
+        document.getElementById("array-index-display").innerHTML = 
+            `<strong>Array Index:</strong> The core language is ${tools[2]}.`;
+        const lastItem = tools.pop(); 
+        const fullList = tools.join(" & ");
+        document.getElementById("array-methods-display").innerHTML = 
+            `<strong>Array Methods:</strong><br>` +
+            `Popped Item: ${lastItem}<br>` +
+            `Remaining List (Joined): ${fullList}`;
+    </script>
+</body>
+</html>
